@@ -1,0 +1,12 @@
+{
+  "name": "seungyeon-marketplace",
+  "description": "AI 커리어 캠프에서 쌓은 작업 방식을 담은 Claude Code 플러그인 마켓플레이스",
+  "owner": { "name": "seungyeon" },
+  "plugins": [
+    {
+      "name": "camp-engineer",
+      "source": "./plugins/camp-engineer",
+      "description": "1인 개발 페르소나. 현황판, 기능 단위 커밋, 백그라운드 에이전트 지휘 스킬"
+    }
+  ]
+}
