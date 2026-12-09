@@ -12,6 +12,15 @@
         "type": "separator"
       },
       {
+        "id": "10",
+        "type": "thinking-effort",
+        "color": "blue"
+      },
+      {
+        "id": "11",
+        "type": "separator"
+      },
+      {
         "id": "3",
         "type": "context-length",
         "color": "brightBlack"
