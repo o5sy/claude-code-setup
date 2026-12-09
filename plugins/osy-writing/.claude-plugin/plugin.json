@@ -1,0 +1,8 @@
+{
+  "name": "osy-writing",
+  "version": "0.1.0",
+  "description": "블로그 글 스킬: 초심자 개념 설명 편집(blog-concept), 깊은 탐구 글 작성(blog-deep-dive)",
+  "author": {
+    "name": "o5sy"
+  }
+}

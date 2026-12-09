@@ -1,6 +1,0 @@
-{
-  "name": "camp-engineer",
-  "version": "0.1.0",
-  "description": "1인 개발 페르소나. 현황판, 기능 단위 커밋, 백그라운드 에이전트 지휘 스킬",
-  "author": { "name": "seungyeon" }
-}

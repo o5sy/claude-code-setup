@@ -1,12 +1,19 @@
 {
-  "name": "seungyeon-marketplace",
-  "description": "AI 커리어 캠프에서 쌓은 작업 방식을 담은 Claude Code 플러그인 마켓플레이스",
-  "owner": { "name": "seungyeon" },
+  "name": "osy",
+  "description": "o5sy의 Claude Code 스킬 묶음",
+  "owner": {
+    "name": "o5sy"
+  },
   "plugins": [
     {
-      "name": "camp-engineer",
-      "source": "./plugins/camp-engineer",
-      "description": "1인 개발 페르소나. 현황판, 기능 단위 커밋, 백그라운드 에이전트 지휘 스킬"
+      "name": "osy-core",
+      "source": "./plugins/osy-core",
+      "description": "늘 쓰는 스킬: 듣는 사람 수준에 맞춘 설명(eli5)"
+    },
+    {
+      "name": "osy-writing",
+      "source": "./plugins/osy-writing",
+      "description": "블로그 글 스킬: 초심자 개념 설명 편집, 깊은 탐구 글 작성"
     }
   ]
 }
