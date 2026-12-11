@@ -86,7 +86,7 @@ done
 # 4. 마켓플레이스와 플러그인
 say "플러그인"
 run claude plugin marketplace add o5sy/claude-code-setup || say "마켓플레이스가 이미 있거나 등록에 실패했어요. 계속 진행해요."
-for p in osy-core osy-writing; do
+for p in osy-core osy-writing osy-learn; do
   run claude plugin install "$p@osy" --scope user || say "$p 설치 실패. /plugin 화면에서 확인해 주세요."
 done
 # 플러그인으로 옮긴 스킬의 예전 사본은 백업으로 치운다 (같은 스킬이 두 번 뜨지 않게)

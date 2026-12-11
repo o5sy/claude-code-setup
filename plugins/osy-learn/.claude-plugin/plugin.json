@@ -1,0 +1,8 @@
+{
+  "name": "osy-learn",
+  "version": "0.1.0",
+  "description": "사후학습 스킬: 결정 되짚기 회고(adr-retro), 코드 흐름 추적(code-trace)",
+  "author": {
+    "name": "o5sy"
+  }
+}

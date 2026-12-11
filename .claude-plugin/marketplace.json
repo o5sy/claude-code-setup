@@ -14,6 +14,11 @@
       "name": "osy-writing",
       "source": "./plugins/osy-writing",
       "description": "블로그 글 스킬: 초심자 개념 설명 편집, 깊은 탐구 글 작성"
+    },
+    {
+      "name": "osy-learn",
+      "source": "./plugins/osy-learn",
+      "description": "사후학습 스킬: 결정 되짚기 회고(adr-retro), 코드 흐름 추적(code-trace)"
     }
   ]
 }

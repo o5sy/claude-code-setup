@@ -37,6 +37,7 @@
   "enabledPlugins": {
     "osy-core@osy": true,
     "osy-writing@osy": true,
+    "osy-learn@osy": true,
     "figma@claude-plugins-official": false,
     "ouroboros@ouroboros": false
   },
