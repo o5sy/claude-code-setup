@@ -17,7 +17,7 @@ cd ~/claude-code-setup
 | `home/rules/common/` | 말투 · 작업 방식 · 개발 방식 | 링크 |
 | `home/settings.base.json` | 모델 · 테마 · 플러그인 켜기/끄기 | 이 컴퓨터 설정과 합치기 |
 | `home/keybindings.json` | 단축키 | 링크 |
-| `.claude-plugin/marketplace.json` + `plugins/` | 내 스킬 묶음 (`osy-core`, `osy-writing`) | `claude plugin install` |
+| `.claude-plugin/marketplace.json` + `plugins/` | 내 스킬 묶음 (`osy-core`, `osy-writing`, `osy-learn`) | `claude plugin install` |
 | `home/statusline.sh` + `home/ccstatusline/` | 상태줄: 모델 · 컨텍스트 포화도 · 브랜치 ([ccstatusline](https://github.com/sirmalloc/ccstatusline)) | 링크 |
 | (MCP) | [Context7](https://context7.com): 최신 라이브러리 문서 조회 | `claude mcp add` |
 | `install.sh` | 위 전부 + Orca 프로필 연결 | |
